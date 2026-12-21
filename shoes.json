@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-03",
+  "last_updated": "2026-12-21",
   "maintained_by": "Stack & Drop — manual review",
   "shoes": [
     {
@@ -11654,6 +11654,47 @@
         "source_url": "https://www.hoka.com/en/us/womens-everyday-running-gear/clifton-11/1176573.html",
         "checked_at": "2026-10-28",
         "note": "Manufacturer US list price; checked 2026-10-28."
+      }
+    },
+    {
+      "id": "altra-escalante-racer-2-men",
+      "brand": "Altra",
+      "model": "Escalante Racer 2",
+      "gender": "men",
+      "drop_mm": 0,
+      "weight_oz": 8.8,
+      "stack_heel_mm": 22,
+      "stack_forefoot_mm": 22,
+      "toe_box": "Original FootShape",
+      "use_case": "Road running / Speedwork / Road racing",
+      "foam": "Altra EGO",
+      "price_usd": 145,
+      "price_type": "US list price",
+      "verdict": "A lightweight zero-drop road shoe with an engineered knit upper, Altra EGO foam and a low 22 mm stack, aimed at speed workouts, fast training runs and race day.",
+      "source_url": "https://www.altrarunning.com/en-us/products/mens-escalante-racer-2-al0a85ng",
+      "source_type": "manufacturer",
+      "sourced_at": "2026-12-21",
+      "weight_reference_size": null,
+      "source_notes": "Weight reference size not specified on the manufacturer page. Stack printed as a single 22 mm value; with the stated 0 mm drop, heel and forefoot are both 22 mm. Checked Black colorway (variant 47943871070375); US list price $145.",
+      "manufacturer_support": {
+        "wording": "Neutral",
+        "source_url": "https://www.altrarunning.com/en-us/products/mens-escalante-racer-2-al0a85ng?variant=47943871070375",
+        "scope": "model",
+        "checked_at": "2026-12-21"
+      },
+      "release_date": "2024-05",
+      "release_source_url": "https://www.runningwarehouse.com/catpage-VIDFL160.html",
+      "release_notes": "Specialist-retailer evidence: Running Warehouse first-look video covering the Escalante Racer 2 alongside the Escalante 4, listed May 6, 2024; a Japanese launch announcement is dated May 18, 2024. Month-level model launch, not a colorway date. Predates the preferred two-year window; retained under the flexible recency policy.",
+      "release_audit_status": "outside_window",
+      "release_audited_at": "2026-12-21",
+      "price_source_url": "https://www.altrarunning.com/en-us/products/mens-escalante-racer-2-al0a85ng",
+      "spec_availability": {
+        "weight_reference_size": {
+          "status": "not_published",
+          "source_url": "https://www.altrarunning.com/en-us/products/mens-escalante-racer-2-al0a85ng",
+          "checked_at": "2026-12-21",
+          "note": "The checked manufacturer page does not publish this specification for this version."
+        }
       }
     }
   ]
