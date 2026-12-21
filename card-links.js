@@ -1,4 +1,4 @@
-// Existing US product URLs checked 2026-10-29. Unconfirmed links are omitted.
+// Existing US product URLs checked 2026-10-29; altra-escalante-racer-2-men/-women checked 2026-12-21. Unconfirmed links are omitted.
 const verifiedManufacturerLinks = Object.freeze({
   "altra-lone-peak-9": "https://www.altrarunning.com/en-us/products/mens-lone-peak-9-al0a85pg",
   "altra-olympus-275-men": "https://www.altrarunning.com/en-us/products/mens-olympus-275-al0a85rt",
@@ -138,5 +138,7 @@ const verifiedManufacturerLinks = Object.freeze({
   "puma-velocity-nitro-trail-women": "https://us.puma.com/us/en/pd/velocity-nitro-trail-running-shoes-women-womens-trail-running-shoes/312951",
   "puma-voyage-nitro-4-women": "https://us.puma.com/us/en/pd/voyage-nitro-4-womens-trail-running-shoes/311042",
   "puma-velocity-nitro-5-men": "https://us.puma.com/us/en/pd/velocity-nitro-5-mens-road-running-shoes/312944",
-  "nike-pegasus-42": "https://www.nike.com/t/pegasus-42-mens-road-running-shoes-S1bYkOza/IB1873-005"
+  "nike-pegasus-42": "https://www.nike.com/t/pegasus-42-mens-road-running-shoes-S1bYkOza/IB1873-005",
+  "altra-escalante-racer-2-men": "https://www.altrarunning.com/en-us/products/mens-escalante-racer-2-al0a85ng",
+  "altra-escalante-racer-2-women": "https://www.altrarunning.com/en-us/products/womens-escalante-racer-2-al0a85nh"
 });
